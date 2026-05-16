@@ -1,0 +1,15 @@
+dvc
+mlflow
+fastapi
+uvicorn
+great_expectations
+evidently
+scikit-learn
+pandas
+pytest
+pytest-cov
+psycopg2-binary
+requests
+pydantic
+pydantic-settings
+python-multipart
