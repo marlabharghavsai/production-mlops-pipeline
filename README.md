@@ -66,3 +66,5 @@ This project is a complete, end-to-end MLOps pipeline for a machine learning mod
    ```bash
    pytest --cov=src tests/
    ```
+ 
+"## Deployment Steps" 
