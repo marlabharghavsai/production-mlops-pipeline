@@ -68,3 +68,4 @@ This project is a complete, end-to-end MLOps pipeline for a machine learning mod
    ```
  
 "## Deployment Steps" 
+"Check out the walkthrough for more details." 
